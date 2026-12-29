@@ -15,7 +15,7 @@ You are welcome to fork Solid Self, learn from it and reuse its code. Solid Self
   `gradle.properties` uses `#` instead of `//`.
 - **Link the original** visibly wherever you offer your version: README, project page, mod page and download page. For example:
 
-  > Based on [Solid Self](https://github.com/Cloakyi/solid-self) by [Cloaki](https://cloaki.de).
+  > Based on [Solid Self](https://github.com/Cloaki-Studio/solid-self) by [Cloaki](https://cloaki.de).
 - **Don't use Cloaki's name or logo** to advertise your version or to make it look made or supported by Cloaki.
 
 ## Same license

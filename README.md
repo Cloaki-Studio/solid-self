@@ -5,15 +5,15 @@
 **Solid players with Iris shaders. No more see-through skins, and world outlines finally include you.**
 
 [![Modrinth](https://img.shields.io/badge/Modrinth-Download-1bd96a?style=flat-square&logo=modrinth&logoColor=white)](https://modrinth.com/mod/solid-self)
-[![Release](https://img.shields.io/github/v/release/Cloakyi/solid-self?style=flat-square&color=555&label=Release)](https://github.com/Cloakyi/solid-self/releases/latest)
-[![Build](https://img.shields.io/github/actions/workflow/status/Cloakyi/solid-self/build.yml?branch=main&style=flat-square&label=Build)](https://github.com/Cloakyi/solid-self/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/Cloaki-Studio/solid-self?style=flat-square&color=555&label=Release)](https://github.com/Cloaki-Studio/solid-self/releases/latest)
+[![Build](https://img.shields.io/github/actions/workflow/status/Cloaki-Studio/solid-self/build.yml?branch=main&style=flat-square&label=Build)](https://github.com/Cloaki-Studio/solid-self/actions/workflows/build.yml)
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.1%20to%2026.3-555?style=flat-square)
 ![Fabric](https://img.shields.io/badge/Loader-Fabric-dbd0b4?style=flat-square)
 [![License](https://img.shields.io/badge/License-Cloaki%20License-555?style=flat-square)](LICENSE)
 
 <img src="https://cdn.modrinth.com/data/cached_images/82379814b704589b09448fb9cecb33354e686f40.png" width="820" alt="Before and after: without Solid Self the player is see-through and has no outlines, with Solid Self it is solid and outlined">
 
-[Download](https://modrinth.com/mod/solid-self) · [Wiki](https://github.com/Cloakyi/solid-self/wiki) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/Cloakyi/solid-self/issues/new/choose)
+[Download](https://modrinth.com/mod/solid-self) · [Wiki](https://github.com/Cloaki-Studio/solid-self/wiki) · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/Cloaki-Studio/solid-self/issues/new/choose)
 
 </div>
 
@@ -83,7 +83,7 @@ The solid pass fills the depth buffer first, so glass pixels behind the body are
 | [`SolidSelf.java`](src/main/java/dev/cloakiy/solidself/SolidSelf.java) | Toggle key and saved settings |
 | [`SolidSelfScreen.java`](src/main/java/dev/cloakiy/solidself/SolidSelfScreen.java) | Settings screen (opened from Mod Menu) |
 
-The [wiki](https://github.com/Cloakyi/solid-self/wiki/How-it-works) explains it in more detail.
+The [wiki](https://github.com/Cloaki-Studio/solid-self/wiki/How-it-works) explains it in more detail.
 
 ## <img src="https://cdn.modrinth.com/data/cached_images/d982cde41463b81d29fdff97c71eb20de11fe38a.png" width="24" alt="Pixel lever icon"> Building
 
@@ -100,7 +100,7 @@ The jar is written to `build/libs/`. Each target is set up in `versions/<target>
 
 Bug reports, compatibility reports and pull requests are welcome. Please read the [contributing guide](CONTRIBUTING.md) first.
 
-[Bug report](https://github.com/Cloakyi/solid-self/issues/new?template=bug_report.yml) · [Compatibility report](https://github.com/Cloakyi/solid-self/issues/new?template=compatibility_report.yml) · [Feature request](https://github.com/Cloakyi/solid-self/issues/new?template=feature_request.yml)
+[Bug report](https://github.com/Cloaki-Studio/solid-self/issues/new?template=bug_report.yml) · [Compatibility report](https://github.com/Cloaki-Studio/solid-self/issues/new?template=compatibility_report.yml) · [Feature request](https://github.com/Cloaki-Studio/solid-self/issues/new?template=feature_request.yml)
 
 <br>
 

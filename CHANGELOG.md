@@ -24,7 +24,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 ## [1.3.0] - 2026-12-06
 
 ### Added
-- Backport to Minecraft 26.1, 26.1.1 and 26.1.2, the versions where the Iris problem started ([#1](https://github.com/Cloakyi/solid-self/issues/1))
+- Backport to Minecraft 26.1, 26.1.1 and 26.1.2, the versions where the Iris problem started ([#1](https://github.com/Cloaki-Studio/solid-self/issues/1))
 - Support for Minecraft 26.4, released as soon as 26.4 is out
 - Piglins, piglin brutes and zombified piglins are solid as well. Vanilla draws them translucent like players, so they turned see-through with shaders
 - NPC mods that draw their characters with the player model are covered too
@@ -74,8 +74,8 @@ First public release.
 - Requires Fabric API
 - Semi-transparent skin pixels are shown either fully visible or fully invisible
 
-[1.4.0]: https://github.com/Cloakyi/solid-self/releases/tag/v1.4.0
-[1.3.0]: https://github.com/Cloakyi/solid-self/releases/tag/v1.3.0
-[1.2.1]: https://github.com/Cloakyi/solid-self/releases/tag/v1.2.1
-[1.2.0]: https://github.com/Cloakyi/solid-self/releases/tag/v1.2.0
-[1.1.0]: https://github.com/Cloakyi/solid-self/releases/tag/v1.1.0
+[1.4.0]: https://github.com/Cloaki-Studio/solid-self/releases/tag/v1.4.0
+[1.3.0]: https://github.com/Cloaki-Studio/solid-self/releases/tag/v1.3.0
+[1.2.1]: https://github.com/Cloaki-Studio/solid-self/releases/tag/v1.2.1
+[1.2.0]: https://github.com/Cloaki-Studio/solid-self/releases/tag/v1.2.0
+[1.1.0]: https://github.com/Cloaki-Studio/solid-self/releases/tag/v1.1.0

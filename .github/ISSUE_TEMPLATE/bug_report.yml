@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report a bug! Please check the [Troubleshooting](https://github.com/Cloakyi/solid-self/wiki/Troubleshooting) page and the [existing issues](https://github.com/Cloakyi/solid-self/issues) first.
+        Thanks for taking the time to report a bug! Please check the [Troubleshooting](https://github.com/Cloaki-Studio/solid-self/wiki/Troubleshooting) page and the [existing issues](https://github.com/Cloaki-Studio/solid-self/issues) first.
   - type: textarea
     id: description
     attributes:

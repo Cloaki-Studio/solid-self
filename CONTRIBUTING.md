@@ -4,11 +4,11 @@ Thanks for helping out! Solid Self is intentionally tiny: it fixes one rendering
 
 ## Reporting bugs
 
-1. Check the [existing issues](https://github.com/Cloakyi/solid-self/issues) and the [Troubleshooting](https://github.com/Cloakyi/solid-self/wiki/Troubleshooting) page first.
-2. Open a [bug report](https://github.com/Cloakyi/solid-self/issues/new?template=bug_report.yml) and fill in every field.
+1. Check the [existing issues](https://github.com/Cloaki-Studio/solid-self/issues) and the [Troubleshooting](https://github.com/Cloaki-Studio/solid-self/wiki/Troubleshooting) page first.
+2. Open a [bug report](https://github.com/Cloaki-Studio/solid-self/issues/new?template=bug_report.yml) and fill in every field.
 3. Attach your `logs/latest.log` and, if possible, a screenshot or video.
 
-Problems with another mod go into a [compatibility report](https://github.com/Cloakyi/solid-self/issues/new?template=compatibility_report.yml).
+Problems with another mod go into a [compatibility report](https://github.com/Cloaki-Studio/solid-self/issues/new?template=compatibility_report.yml).
 
 ## Pull requests
 

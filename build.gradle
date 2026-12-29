@@ -115,7 +115,7 @@ publishing {
 			pom {
 				name = 'Solid Self'
 				description = 'Renders players as opaque so Iris shader effects include them.'
-				url = 'https://github.com/Cloakyi/solid-self'
+				url = 'https://github.com/Cloaki-Studio/solid-self'
 				inceptionYear = '2026'
 				licenses {
 					license {
@@ -131,8 +131,8 @@ publishing {
 					}
 				}
 				scm {
-					url = 'https://github.com/Cloakyi/solid-self'
-					connection = 'scm:git:https://github.com/Cloakyi/solid-self.git'
+					url = 'https://github.com/Cloaki-Studio/solid-self'
+					connection = 'scm:git:https://github.com/Cloaki-Studio/solid-self.git'
 				}
 			}
 		}
@@ -141,7 +141,7 @@ publishing {
 	repositories {
 		maven {
 			name = "GitHubPackages"
-			url = "https://maven.pkg.github.com/Cloakyi/solid-self"
+			url = "https://maven.pkg.github.com/Cloaki-Studio/solid-self"
 			credentials {
 				username = System.getenv("GITHUB_ACTOR")
 				password = System.getenv("GITHUB_TOKEN")

@@ -7,8 +7,8 @@
   "authors": [{ "name": "Cloaki", "contact": { "homepage": "https://cloaki.de" } }],
   "contact": {
     "homepage": "https://modrinth.com/mod/solid-self",
-    "sources": "https://github.com/Cloakyi/solid-self",
-    "issues": "https://github.com/Cloakyi/solid-self/issues"
+    "sources": "https://github.com/Cloaki-Studio/solid-self",
+    "issues": "https://github.com/Cloaki-Studio/solid-self/issues"
   },
   "license": "LicenseRef-Cloaki",
   "icon": "assets/solidself/icon.png",
