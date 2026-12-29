@@ -114,7 +114,7 @@ Bug reports, compatibility reports and pull requests are welcome. Please read th
 
 [License](LICENSE) · [Notice](NOTICE.md) · [Forks & reuse](FORKING.md) · [Impressum](https://cloaki.de/impressum/) · [Datenschutz](https://cloaki.de/datenschutz/) · [Haftungsausschluss](https://cloaki.de/haftung/)
 
-© 2026 Cloaki. Solid Self is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.
+© 2026 Cloaki. Solid Self is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft. Developed with AI assistance.
 
 </sub>
 
